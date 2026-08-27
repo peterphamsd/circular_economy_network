@@ -1,4 +1,3 @@
-# migrations/003_unique_address_constraint.py
 import sqlite3
 
 conn = sqlite3.connect("circular_economy.db")
